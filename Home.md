@@ -1,1 +1,1 @@
-Welcome to the CatG wiki!
+뭘봐
